@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "name": "Quagsire",
+    "type": "Water",
+    "hp": 95,
+    "sprite": "images/quagsire.jpg",
+    "moves": [
+      {
+        "name": "Mudshot",
+        "type": "Ground",
+        "power": 55,
+        "accuracy": 95
+      },
+      {
+        "name": "Water gun",
+        "type": "Water",
+        "power": 40,
+        "accuracy": 100
+      }
+
+    ]
+
+  },
+  {
+    "id": 2,
+    "name": "Teddiursa",
+    "type": "Normal",
+    "hp": 60,
+    "sprite": "images/teddiursa.png",
+    "moves": [
+      {
+        "name": "Covet",
+        "type": "Normal",
+        "power": 60,
+        "accuracy": 100
+      },
+      {
+        "name": "Lick",
+        "type": "Ghost",
+        "power": 30,
+        "accuracy": 100
+      },
+      {
+        "name": "Tackle",
+        "type": "Normal",
+        "power": 40,
+        "accuracy": 100
+      }
+    ]
+
+  },
+  {
+    "id": 3,
+    "name": "Cubchoo",
+    "type": "Ice",
+    "hp": 55,
+    "sprite": "images/cubchoo.png",
+    "moves": [
+      {
+        "name": "Powder Snow",
+        "type": "Ice",
+        "power": 40,
+        "accuracy": 100
+      },
+      {
+        "name": "Thrash",
+        "type": "Normal",
+        "power": 120,
+        "accuracy": 100
+      },
+      {
+        "name": "Tackle",
+        "type": "Normal",
+        "power": 40,
+        "accuracy": 100
+      }
+
+    ]
+
+  }
+
+]
