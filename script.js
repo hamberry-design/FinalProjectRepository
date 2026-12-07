@@ -1,10 +1,9 @@
-// stores pokemon
+
 let pokemon = [];
 
-//stores the players pokemon choice
+
 let playerpokemon;
 
-//stores the opponents pokemon choice
 let opponentpokemon;
 
 let playerHP;
@@ -41,9 +40,11 @@ Ice : {
 async function loadpokemon() {
     try {
         const response = await fetch("data/pokedex.json");
-        //json to javascript
+
         pokemon = await response.json();
+
         console.log(pokemon);
+
         showSelectScreen();
     } catch (err) {
         console.error("Error loading Pokemon:", err);
@@ -65,10 +66,15 @@ game.innerHTML = `
 pokemon.forEach(function (p) {
     game.innerHTML += `
             <div class="pokemon-card" onclick="startBattle(${p.id})">
+            
                 <h3>${p.name}</h3>
+                
                 <img src="${p.sprite}" alt="${p.name}">
+                
                 <p>Type: ${p.type}</p>
+                
                 <p>Click to choose</p>
+                
             </div>`;
 
 });
@@ -87,6 +93,8 @@ function startBattle(id) {
         return p.id !== id;
     })
     opponentpokemon = opponents[Math.floor(Math.random() * opponents.length)];
+
+
 playerHP = playerpokemon.hp;
 opponentHP = opponentpokemon.hp;
 
@@ -94,20 +102,27 @@ battleOver = false;
 
 
     let game = document.getElementById("game");
+
     game.innerHTML = `<h2> Battle! </h2>
 
         <div class = "battle-pokemon">
 
         <div>
         <h3>${playerpokemon.name}</h3>
+        
     <img src="${playerpokemon.sprite}" alt="${playerpokemon.name}">
+    
 <p> HP: <span id="player-hp">${playerHP}</span></p>
+
 </div>
 
     <div>
     <h3>${opponentpokemon.name}</h3>
+    
 <img src="${opponentpokemon.sprite}" alt="${opponentpokemon.name}">
+
 <p>HP: <span id="opponent-hp">${opponentHP}</span></p>
+
 </div>
 
 </div>
@@ -119,6 +134,7 @@ battleOver = false;
 
 
     let moves = document.getElementById("moves");
+
     playerpokemon.moves.forEach(function(move,index){
         moves.innerHTML += `
         <button onClick="playerAttack(${index})">
@@ -211,7 +227,9 @@ function opponentAttack() {
 }
 
 function finishbattle(won) {
+
     let game = document.getElementById("game");
+    
     if (won) {
         let wins = Number(localStorage.getItem("wins")) || 0;
 
